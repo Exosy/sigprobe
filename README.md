@@ -1,5 +1,7 @@
 # sigprobe
 
+[![ci](https://github.com/Exosy/sigprobe/actions/workflows/ci.yml/badge.svg)](https://github.com/Exosy/sigprobe/actions/workflows/ci.yml)
+
 Webhook handlers are public URLs that change orders, accounts and permissions. The only thing protecting them is a signature check, and tests usually cover just the happy path: a valid delivery is accepted.
 
 sigprobe tests the other half. It sends your endpoint forged, tampered and stale deliveries and tells you which ones it accepted.

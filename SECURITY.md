@@ -1,8 +1,8 @@
 # Security policy
 
-Please report vulnerabilities through **Security > Report a vulnerability** on this repository, not in a public issue.
+Please do not describe a vulnerability in a public issue. Open an issue that only says you have a security report, without details, and a private way to share it will be arranged.
 
-Useful to include: the version, the command you ran, and what you expected. Replace real secrets and URLs first.
+Useful to include in the report: the version, the command you ran, and what you expected. Replace real secrets and URLs first.
 
 In scope, for example:
 
