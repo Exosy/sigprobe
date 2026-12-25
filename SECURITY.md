@@ -1,8 +1,8 @@
 # Security policy
 
-Please do not describe a vulnerability in a public issue. Open an issue that only says you have a security report, without details, and a private way to share it will be arranged.
+Please report vulnerabilities privately with [this form](https://github.com/Exosy/sigprobe/security/advisories/new), not in a public issue. Only the maintainer can see the report.
 
-Useful to include in the report: the version, the command you ran, and what you expected. Replace real secrets and URLs first.
+Useful to include: the version, the command you ran, and what you expected. Replace real secrets and URLs first.
 
 In scope, for example:
 
